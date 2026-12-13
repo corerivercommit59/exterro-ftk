@@ -123,3 +123,4 @@ Yes, when the case database is hosted on a shared server. Additional examiners c
 Exterro FTK is a registered product of Exterro, Inc. Windows is a trademark of Microsoft Corporation. All other product names and formats mentioned, including EnCase, UFED, and Cellebrite, belong to their respective owners and are referenced only for compatibility context.
 
 <!-- m:5567dfcf5f -->
+
